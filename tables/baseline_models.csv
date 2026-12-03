@@ -1,0 +1,4 @@
+model,mean_accuracy,std
+Always guess the biggest group,0.442,0.005
+Decision tree (depth 3),0.956,0.009
+Logistic regression,0.988,0.006

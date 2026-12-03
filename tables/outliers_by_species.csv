@@ -1,0 +1,4 @@
+species,bill_depth_mm,bill_length_mm,body_mass_g,flipper_length_mm
+Adelie,1,0,0,2
+Chinstrap,0,0,2,0
+Gentoo,0,1,0,0

@@ -1,0 +1,6 @@
+,bill_length_mm,bill_length_mm,bill_depth_mm,bill_depth_mm,flipper_length_mm,flipper_length_mm,body_mass_g,body_mass_g
+,mean,std,mean,std,mean,std,mean,std
+species,,,,,,,,
+Adelie,38.8,2.7,18.3,1.2,190.0,6.5,3700.7,458.6
+Chinstrap,48.8,3.3,18.4,1.1,195.8,7.1,3733.1,384.3
+Gentoo,47.5,3.1,15.0,1.0,217.2,6.5,5076.0,504.1

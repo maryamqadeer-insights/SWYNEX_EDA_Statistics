@@ -1,0 +1,4 @@
+pair,mean_difference_g,p_value,significant_at_0.05
+Adelie vs Chinstrap,-32.4,0.8806665865088705,False
+Adelie vs Gentoo,-1375.4,0.0,True
+Chinstrap vs Gentoo,-1342.9,0.0,True
